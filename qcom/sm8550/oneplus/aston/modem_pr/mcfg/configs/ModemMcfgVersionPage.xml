@@ -1,0 +1,1320 @@
+<?xml version='1.0' encoding='utf-8'?>
+<contents>
+    <version name="version">
+        modem_mcfg_v.20260817.202232
+        </version>
+    <path-hash name="mcfg_sw/generic/AF/CellC/Commercial/SAfrica/mcfg_sw.mbn">
+        cce0f01d3a4d314cc8505aa2cbd88da0971ca4364ece170e2de9a9815c414092
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/MEA/STC/Commercial/SA/mcfg_sw.mbn">
+        fe327653940cf13dcc73f5c4cd18c0c0c81d991425b8b837a0eec186c5077830
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/APAC/DCM/Commercial/mcfg_sw.mbn">
+        bc0a80d087558206e05f0470153442e1d79bbefad76f81a1d688761812abd6e2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/APAC/KDDI/Commercial/mcfg_sw.mbn">
+        d61e4d513de9e374eaa00a31dd10fbb364fcc97290fc099d6d7453f81e21f147
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/APAC/Rakuten/Commercial/mcfg_sw.mbn">
+        3d4832bb0cf65466373e5564580b48bb98b83e016c288359c1a75e6abdf45cba
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/APAC/SBM/Commercial/mcfg_sw.mbn">
+        f7fbd86fab6dafe26db279e923a5d38548cf30ede6cde9459a60908d77924ce7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/APAC/Reliance/Commercial/mcfg_sw.mbn">
+        eb45285f7db0f5acc89900c98c760fd50a030742cb2ced8dd161ee5c63bc2da3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/Sbermobile/VoLTE/RU/mcfg_sw.mbn">
+        183e5ce7b925cde7b967327ade9a9294a20a02281d052331db69d1e50e8c52d4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/MegaFon/Commercial/RU/mcfg_sw.mbn">
+        7521e6bf748e18fcc2706e1d4ca8c721f2a91681bd1d9606def76c522af04db6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/Yota/Commercial/RU/mcfg_sw.mbn">
+        1691823c6bb17a20cfa18b980dbb4b137e7961961b0e0581ba9e6357601c4f46
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/VTB/VoLTE/RU/mcfg_sw.mbn">
+        a28ec326c86cc34085d97b172df4ef5485a8ba865573a1b6380ba869d15af93a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/Beeline/VoLTE/RU/mcfg_sw.mbn">
+        43f64b5c76f932f95e69757a8f5ab27f08feaf5513108d65cccdf03b5843c8e8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/MTS/Commercial/RU/mcfg_sw.mbn">
+        18f78d0b574830685dda7b0f02e9d4b6a85b2b72afe18ddd687b81fc1967a527
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/Miatel/VoLTE/RU/mcfg_sw.mbn">
+        c137c6f9bf645e4e8b2e975e1e79bdb77ee6592076cec670d49fcbb3e39e846d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/Motiv/VoLTE/RU/mcfg_sw.mbn">
+        e9b0dda72b9107256ff54065f12fe587bd69a4386fc928288c58a6d01f4ed5fe
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/Tele2/VoLTE/RU/mcfg_sw.mbn">
+        af1293795f3d483ca5caf1bb82c0d0bb82195e3c29155edf7ab98e01f44fb776
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Russia/Alfa/VoLTE/RU/mcfg_sw.mbn">
+        93f91e756a833ce9058cb0c1ed48cfdb05e8a029c676251bda793893809ef350
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/NA/Telus/Commercial/CA/mcfg_sw.mbn">
+        7bf1b31b8950e0253e922392af24c5add5302bf279843acbb752fc33c4ac50f4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/NA/TMO/Commercial/mcfg_sw.mbn">
+        2d60053bc4d288cec6cd7c54c6c4b29a77775a465f3a8077afc3277f27184eb7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/NA/Verizon/CDMAless/mcfg_sw.mbn">
+        590375413232f5b5ed732f06ccb86f6c92303d777029a4f5067f1d378f7dbf76
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/NA/ATT/VoLTE/mcfg_sw.mbn">
+        f0399e09a08d4d96c2557163675b15eafeabe6559b3295d6a6a97057530cfa6a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/NA/Rogers/Commercial/CA/mcfg_sw.mbn">
+        ae384a87996a22626b68d5b58675a9665734ff8e6e396bcf13e263b12265527c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/NA/Sprint/Commercial/mcfg_sw.mbn">
+        0fa40ea405044f3084b241d06ead6144b9966116402dff8264cbf3ba6eef8274
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/NA/Bell/Commercial/CA/mcfg_sw.mbn">
+        cf6d2cdb83f1b15e36121f839adbd3e151a399ef7d32a1b42cbc7817a7688690
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/TStar/Commercial/TW/mcfg_sw.mbn">
+        c45979193d1bc265c57f8e79d4d87841f584f426705585707991bcc0f2463f53
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/AIS/Commercial/Thailand/mcfg_sw.mbn">
+        9e042dc5e65c1bef16ae6696d01b8df28fef68f75c02d8340a2cd0528031128c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/HKT/Commercial/HK/mcfg_sw.mbn">
+        c146786317183f6d0cb439a6e10c43555aad579b5298b6e1a91860707d166ec2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/YTL/Commercial/mcfg_sw.mbn">
+        dceb0106081f8ad92bee95d6b2e4f5ab96980010c39643528f3d198f459b038b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/M1/Commercial/SG/mcfg_sw.mbn">
+        60088f359396d29371a33331be11965316b69482772883cf8e5bac7fe30c526d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/FarEastOne/Commercial/mcfg_sw.mbn">
+        13e8b7b7c1bc2b3e82eda40f7814896d6f213ba0cb18ed7ffb41d394b99225fe
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/3HK/Commercial/HK/mcfg_sw.mbn">
+        39945755f5a13fc561a57b9b73760fb24a9a82bfa2bcaba2fdcac9758248bbb9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/SmarTone/Commercial/HK/mcfg_sw.mbn">
+        19cdc2d3358cd827cf56ce5b4d729928e7b61dcbc52cdb3f41e40086b7b0d9f1
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/APT/Commercial/mcfg_sw.mbn">
+        c247c5e5e3cd400ed613c46692d09f4fcb385a9ed05715d773d4c9aafebb0fb0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/StarHub/Commercial/SG/mcfg_sw.mbn">
+        a305139f4f143825e2258bbfc872a044d12b2c2ae9602081839777e5c5b065cb
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/TM/Commercial/mcfg_sw.mbn">
+        f7b4b63383d561985642d887b08ead930d252945f90635249ad5f5907969674d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/Singtel/Commercial/Singapore/mcfg_sw.mbn">
+        9624bb6aae5126b9cd8a7369b4e4a01bbc4cb321609d103993ab07c90462fa7a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/Globe/Commercial/PH/mcfg_sw.mbn">
+        3643f4d3d583344d51c1e4aef079937176a3a28e5e467e3ebc5d708a929e0dd6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/Truemove/Commercial/VoLTE/mcfg_sw.mbn">
+        24d4cbd5243c9b76e3bad0cd17490e506a4126f043574c198b65be0ab80e7141
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/Viettel/Commercial/Vietnam/mcfg_sw.mbn">
+        cdf55c5a68eeecad3d41b02bdecfe24ed56b3cd082bcea52544884a814fb895b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/UMobile/Commercial/Malaysia/mcfg_sw.mbn">
+        be874d59a9665b35666edc02d0834260830aedb144779450dc84c32d069fe811
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/DTAC/Commercial/VoLTE/mcfg_sw.mbn">
+        3295bf3e12500caebe5fc9b6107a6d59495807002bcfd7dc00e34008f7004d44
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/P1/Commercial/Malaysia/mcfg_sw.mbn">
+        fa5ce240434e392f9a236e6d102cc82035ce7674a13a04910e11bc7551fd92b7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/ChunghwaTel/Commercial/TW/mcfg_sw.mbn">
+        c8996c864fd5d0cc9abff3d1d3c09f9cf7fcb5a5dd84fed28ee4e210c48187da
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/SEA/Smartfren/Commercial/mcfg_sw.mbn">
+        821b62dceec63a50593db890a65a0f6958e45c3b5d3197a08485e22fd19ced58
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/LATAM/AMX/VoLTE/mcfg_sw.mbn">
+        458d5fe479644abc518ae739d7136db6afcc6f133321153062287fff07d6c911
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/LATAM/Claro/Commercial/Brazil/mcfg_sw.mbn">
+        20be4a6515a67e6e386ef85267d8109e8e7009431d1bc7dcb42c01cc4c7e82f4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/LATAM/Claro/Commercial/Colombia/mcfg_sw.mbn">
+        d059102ce862f21f92ab85bcedfcbb1c11480a3fbc2fdb1e65902599c2e4dbdc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/LATAM/VIVO/Commercial/Brazil/mcfg_sw.mbn">
+        92df812d2ca8ac72532e8d41bea6b5e9332ce92af62671ada8b71259cfc709b0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/LATAM/Telefonica/Commercial/Peru/mcfg_sw.mbn">
+        597e76d811de92f83b4651b5936c14c6b02ee0ad90b7eaec78503c6b373b1853
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/LATAM/Telefonica/Commercial/Colombia/mcfg_sw.mbn">
+        e40f036ba02aafc064b183e39837b434989a6b7ba6d4bbfe77b347735fb98124
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/LATAM/TIM/Commercial/Brazil/mcfg_sw.mbn">
+        7f67314b5237f86534374215a7775fc6d06089cbe33b09914e0141e18a635fbf
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/AUNZ/Optus/Commercial/AU/mcfg_sw.mbn">
+        7fab8f3c1f8013c441ab4c2527807d3242631d24bbdaf8dd32e0a26fdfb448df
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/AUNZ/Pivotel/Commercial/mcfg_sw.mbn">
+        acc756804c1c8e771877e057509abbeb9bf4f1fefebe95818d70fffc156f58a8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/AUNZ/Telstra/Commercial/mcfg_sw.mbn">
+        80bc9fa0a12eacddb731cb3f8961eee7c91472461fca020f986a22a02c44767c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/AUNZ/Vodafone/Commercial/mcfg_sw.mbn">
+        bcd6ba7f80dddef1fd3d80330a7bac4a1940d4ebd721f7525ca3d882c305b5f8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Korea/KT/Commercial_KT_LTE/mcfg_sw.mbn">
+        e74c224b3077470f88996b2dfa2ed0ef2439011b0d14e3c521d281224d02e141
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Korea/SKT/Commercial/mcfg_sw.mbn">
+        66afcf4b2eadb5e11bd4e68ef372addc675702fffbf7291293ac301cf96faf3b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/Korea/LGU/Commercial/mcfg_sw.mbn">
+        b060b67f0c9b58312d2f75be4fb0f0a1954b562a544e86016d846bb1d0c0dc15
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Lab/CTA/mcfg_sw.mbn">
+        8de6a4cb7497b233595fa3020bbc24830f94cffc07e24bde89d873de8dd86b09
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Lab/EPS_Only_VoLTE_Conf/mcfg_sw.mbn">
+        9d356fd1c0d86872b498bc577dba1417f07ba5fe9b09c0c7ef411fbdc967ffe9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Lab/TEST_EPS_ONLY/mcfg_sw.mbn">
+        80a9e14385bc7a518df379c2c2f322c56e93c6d0f8c6b1ecc7659a1ec1e9af72
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Lab/TEST/mcfg_sw.mbn">
+        33cb6c2bd69ea9752f90a1766f2761d4f18076898c8ea719145549904374f1cc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Lab/TEST_NO_APN/mcfg_sw.mbn">
+        b6001ebb8a5c63494b4dd9b557d7f4fceb1f21099cabd39f63475fff11c7aa4e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Lab/VoLTE_Conf/mcfg_sw.mbn">
+        2e3e5d417af4a80e54568f44268912a0013673033a15b56ccd5aced3fa3eeb51
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Lab/NoAPN_Vo_Conf/mcfg_sw.mbn">
+        c1fcc69bf2f428cee54d54d39e4e705950c3c9dcd166310914cb0cf510704108
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Commercial/OPLUS_hVoLTE_OpenMkt/mcfg_sw.mbn">
+        d35c3efe470113ac3cc0efa5b025335218524adb514b95c336d08ddbd0e190d8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CT/Commercial/VoLTE_OpenMkt/mcfg_sw.mbn">
+        5db9c27762d298e0a766a1ec259efd67e2edeee8e036857497509b93da8361f9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CU/Lab/Test/mcfg_sw.mbn">
+        008fc9fd307424baf05568ef6837e3e7050b2b07623a5d77753450c950c91bb6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CU/Commercial/OPLUS_VoLTE/mcfg_sw.mbn">
+        ad11aac0c99c20cd4fc491d8a392b390f99e9273f8be3ea01d5b058d856dd037
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CU/Commercial/VoLTE/mcfg_sw.mbn">
+        65d8e3f1de0c88515b45e854e7fbf8b45c288207a7f217aaeb043b001986c148
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/W_IRAT_Comb_Attach/mcfg_sw.mbn">
+        40e4f5dd9eed43b736dec58844d18df1d955e2af4186d7de53007514a943b745
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/RRLP_LocTech/mcfg_sw.mbn">
+        12780195924eb05c2e9869099a7eb86a0499058f75a9ea4b3ceeaa88622847cc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/LPP_LocTech/mcfg_sw.mbn">
+        705fa347e244c43f5c075b10b5c0bfd05d75d335491afd6e8ec6c2415f75ccb7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/EPS_Only/mcfg_sw.mbn">
+        2e4d804d4c237c132fb82d0710d2b83b1250a3457682cb5c2d37743e0ba34761
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/AGNSS_LocTech/mcfg_sw.mbn">
+        a32bae476985c34052201fd02951765254043d5f0851b27d02ca77235f7666d2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/Nsiot_VoLTE/mcfg_sw.mbn">
+        ac6b7a65a31d6b1b55cc01d8b8add2282c36e5e38cd0e39fd41c2527c0e27a9f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/OPLUS_Nsiot_VoLTE/mcfg_sw.mbn">
+        db91a757852b819d9d61832cd06f6f5c3c121cd1bcc38009242d962b32543ab4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/TGL_Comb_Attach/mcfg_sw.mbn">
+        44763489a22b8c7e75f7beb07f3d3a964ee0d277a6f98e4a2027b99232229c75
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Lab/Conf_VoLTE/mcfg_sw.mbn">
+        37d8f35a88eabbd272b5b084caf53bcc70bb50ae69e97be1f8d0bead5d4532c5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Commercial/OPLUS_Volte_OpenMkt/mcfg_sw.mbn">
+        f4368e307209ed61ce25d1aa74375882530cbc43a2495683fd02a36160db0a0f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/China/CMCC/Commercial/Volte_OpenMkt/mcfg_sw.mbn">
+        08e3a6bab510e691237c14d8da69e65e41843d88870de40b7611a8edbfacba87
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/TDC/Commercial/Denmark/mcfg_sw.mbn">
+        3569d46a72ac32fa3d1ffd48201acf8b18360a18968d1818004522fe6844b60e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/H3G/Commercial/Austria/mcfg_sw.mbn">
+        b54a09ef78ec27015ff48942a25c2b0d945bfb5e89a08d2b900bebb26e1a2b62
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/H3G/Commercial/SE/mcfg_sw.mbn">
+        7fc697336274ffb932e00df1bbc28bd34d6b64def054b173bf6b43c65afbe056
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/H3G/Commercial/Denmark/mcfg_sw.mbn">
+        e0ff17b17caae695d5aa9a44e08fae342fd3b1193a01dd60db26a7bbaf1705e4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/SFR/Commercial/FR/mcfg_sw.mbn">
+        50595f206dff5046bd9661f280076eb12a9f4740b15cdc53564c2d1aaefd41bd
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Telenor/Commercial/Norway/mcfg_sw.mbn">
+        66ce36b356246841589550e743e48ca1427c25e3dbd7c72b4eb7fdf8cd239786
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Telenor/Commercial/Denmark/mcfg_sw.mbn">
+        6cbcf854da8d0e79e847f7eb008caa92b30f280c8fe3633be03f6b709141af20
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Swisscom/Commercial/Swiss/mcfg_sw.mbn">
+        7ebba565d01cc32836db682beb8afd90d455258bf76ec368e075170a33a43750
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/VoLTE/Commercial/mcfg_sw.mbn">
+        4d88425ea944dd71b837d0788570564bda1d931fbf195b50d594543e530143c3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/Austria/mcfg_sw.mbn">
+        11c9ae2b8d894533374ce02067893900891be18838018eb73a65d25fdc96c685
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/NL/mcfg_sw.mbn">
+        d013156457936b927fcbd5a1502eb25048b7fb213b9657103cae7485fec9a213
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/Croatia/mcfg_sw.mbn">
+        7710e4f35af2d3916b98f0567c1ea497642e3ec4746fb5b41742549b347ed0c9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/CZ/mcfg_sw.mbn">
+        08c792db0a400b06505908e46ffda2994ba2cf9988a5c0ca852168056930f846
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/Slovakia/mcfg_sw.mbn">
+        7d0645b7e8182efadb964533211c9b750a91246b406c9beb0fa0c754eb99d2e3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/Hungary/mcfg_sw.mbn">
+        a0ee7c19e47f2c0a25d3cc042f4eb67f87c136f785a4a415caa7563fb64ee7f2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/PL/mcfg_sw.mbn">
+        a6c829d624187b37dae077f4297dd362089d855af8a71b45d06bb5db30a3d7eb
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/DT/Commercial/Greece/mcfg_sw.mbn">
+        7ff2c95d3e79bd8707109b0a900c3218ac1dc701060583ce09c6c35b9415f789
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Drillisch/Commercial/Germany/mcfg_sw.mbn">
+        4683d8403b1bfc4e17d491699f054f90385721d74f0e2c1acfb60fac66443d3f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/EE/Commercial/mcfg_sw.mbn">
+        c106292bb162a40baaacd556b88c0ff0c301cf168b80aaf89fd8eb8adb9d9a40
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Bouygues/Commercial/France/mcfg_sw.mbn">
+        4dbc38f45e2224139f388348048f7094cb2956e9348b8e16913f5937ad5fcdfc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Telia/Commercial/Norway/mcfg_sw.mbn">
+        3222c0bbef20574aa7cd7e7e003a162e85e64e57df5b4fdac19845c02e282d46
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Telia/Commercial/Sweden/mcfg_sw.mbn">
+        d6bd0e2b390751711961ed20ee868cb3fdc72439c26f887d2b31ecbe73df0cf2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Telefonica/Commercial/DE/mcfg_sw.mbn">
+        7c0249b30dc45f35395fc0c374b833cb0a6a7bb144cec39fec486a3b69a3bc99
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Telefonica/Commercial/UK/mcfg_sw.mbn">
+        91f17af85d46a6c187de6ca34501fc172314f092febd54340de65dfb629abf9c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Telefonica/Commercial/Spain/mcfg_sw.mbn">
+        04f1151f0fdd459f2a33008a9ea79e970f64cf3c7657545694ffeaa5fc4f47b2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/Lab/Germany/mcfg_sw.mbn">
+        800a878f3ff93230e49ffa80f54667e0999156e578f32fc8c77af287a08c0063
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/Netherlands/mcfg_sw.mbn">
+        24932d9cbe167e2f52153ba195e18456a45759df1a13970b4516755d47a4706e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/UK/mcfg_sw.mbn">
+        74a253809a19fd0bdfb7121b592d52ae3c84623c50199d1dffe5d60cf83eb6b4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/Spain/mcfg_sw.mbn">
+        19a8e2ec9b43b171a4154cb7b92b5d3d4dbd87d82677f8c382bde6f0b1b712f6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/SAfrica/mcfg_sw.mbn">
+        39226b317c76c0d056ced7a5614311fe50a0054dca5c8cbbd722c3226383e320
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/CZ/mcfg_sw.mbn">
+        90070b29f5dfe2c35302a24eed41ca7e8d9cc40e2f3e55bedfe848cef108a068
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/Italy/mcfg_sw.mbn">
+        fc7de1a8fcc52a64bf81e763cb53f63b1b6b796ec7e6f92527c60762c6031665
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/Portugal/mcfg_sw.mbn">
+        5d1f67671707ada2fc4142cc61dd89b6ba3cd5ccc5ee1933f9d6f096efb987cc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/Germany/mcfg_sw.mbn">
+        d4377325ae9a71ee046f991b99d9ee47c7a6485821190d2531deae00bb171685
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/VoLTE/Turkey/mcfg_sw.mbn">
+        beb4e3b4d25d8499a6a974e85b73e946f19bc279da9cb6595d34aa17faa754d7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/Commercial/Ireland/mcfg_sw.mbn">
+        65056413ed6568c33d1594e6d6130f00ec2bc50f1dbe802e51bdaee82520dc00
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/Commercial/Hungary/mcfg_sw.mbn">
+        25b95cb176afbc7bea5305593f39ed1d70eb58272832b5e422b2ac574319418b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Vodafone/MPN/Vodafone/mcfg_sw.mbn">
+        ddb506cb2c02af152fe457e6746a3b30b3f7f638d572e32b8bb7ef712451dd27
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/TIM/Commercial/Italy/mcfg_sw.mbn">
+        e44f6c34e5e99577bfc1f1c11427d66dfae4df517bfccca5178873951b7bacac
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Elisa/Commercial/FI/mcfg_sw.mbn">
+        5574ab989c0c803b97edd322a1b6970e76447a63be2eb02622c1d1c93f46684b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Tele2/Commercial/NL/mcfg_sw.mbn">
+        22f3142c69c55ecfea7ca46f70a0bf07a1f44c429c6bd52c9c7b24069d520f64
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Tele2/Commercial/Sweden/mcfg_sw.mbn">
+        63cc9129f04fd9bdb0b10eec4cc67e78acfaf7f06d8886df5f7315a47695d51b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Orange/VoLTE/Luxembourg/mcfg_sw.mbn">
+        6ed4b2f7f3b3a50d08f6bb3c3360af287765d51e73e45373b452582a00bbfc91
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Orange/Commercial/Romania/mcfg_sw.mbn">
+        1ce0dbac188d32bd28bf5b997444b8a18a46a7858c02f043ef717663a4d91663
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Orange/Commercial/Spain/mcfg_sw.mbn">
+        d4258c7b467f54d058e4b1223ae153fd86245a63ae80ffd5ed3e8a949a3d62d7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Orange/Commercial/France/mcfg_sw.mbn">
+        e0239b0cc02c30b81aad47e60b12fdffe04a3f593099978ad134d74333ab2387
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Orange/Commercial/Slovakia/mcfg_sw.mbn">
+        ce300c8c2673295aeb34c3a4012f72f2ed0fb9048d52c0cc94759530da99283c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/EU/Orange/Commercial/Poland/mcfg_sw.mbn">
+        20aedc28a7e7121924b0c634cb61b566ff927ac02c30607ab93be08d102a78f4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Switzerland/VoLTE/UPC/mcfg_sw.mbn">
+        eaf0629b95055dae11f6c5ade76a0c40209837cd56dca57a0f297b10f25675da
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Switzerland/VoLTE/Sunrise/mcfg_sw.mbn">
+        b7415dca049fc0be933bf2c42f6d42581670ee2aca2ad49ef23052853bae802a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Switzerland/VoLTE/Salt/mcfg_sw.mbn">
+        3e8bcd486c87b2be6cccb6b99a1b95f5515987c5173f3219e2a6f4fb5f21da08
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Switzerland/Commercial/SPUSU/mcfg_sw.mbn">
+        eff653c8f96932b0b968dc4f3862784a2126f3105ec21ba1f1db325d7c08d8c2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/AF/VoLTE/Etisalat/mcfg_sw.mbn">
+        9e1acc548981bfc2b035bb198373813fc3082497c80055ce4c62565c9042613d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Tunisia/VoLTE/Ooredoo/mcfg_sw.mbn">
+        4e6c53192c3593179f0eb62d9512ff5d6e1e37a6028f7324637f2ce499441ad0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Tunisia/VoLTE/Orange/mcfg_sw.mbn">
+        ea0e2e3cf601100d13cf4b3515e9f47cd0c659fba10b247b3f1466c06d598c17
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CO/VoLTE/Tigo/mcfg_sw.mbn">
+        5a6480e4192d006f494276866feab9e4197b389b6bb5efee413d23d8c94ea666
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CO/VoLTE/Avantel/mcfg_sw.mbn">
+        95720b014d2befd46cd0e83a0d582cded42105662735f25156ca2db178f227e0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CO/VoLTE/WOM/mcfg_sw.mbn">
+        263148d080ba4a66c4be8f5686f687cf3630ab21236ea4569a40923f26fca75e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Macedonia/Commercial/DT/mcfg_sw.mbn">
+        6067e4b53474d4a4c31c7c32684148680a793a54096a5e3de5c39022faeeec21
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Macedonia/Commercial/A1/mcfg_sw.mbn">
+        198c1b165c0743057a3aedfa6b5f027e1a296dccc782630fa5fcbb94d69a3c5f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Qatar/VoLTE/Ooredoo/mcfg_sw.mbn">
+        bd2ca2b47456678079dff15bfeffadb92edc3083a69634446b58ffb10093b9fd
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Qatar/VoLTE/VDF/mcfg_sw.mbn">
+        65c4773701f09aadb905c979cf152d751bb6d52cdfa13c7b4cb198884050c599
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/MX/VoLTE/ALTAN/mcfg_sw.mbn">
+        07b0d333a363f232ea5958c9b878450b532c87300bad7c4b967b075ed52d027f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Salvador/VoLTE/Tigo/mcfg_sw.mbn">
+        8079a93f5845cac5526771a636c26e84664de61652cd25b3384da3aad1589484
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Salvador/VoLTE/Claro/mcfg_sw.mbn">
+        1c1aad7c2df2bd51831a9ac91c7c675177ba8dc5c5384950354ff59e6f38bda0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Finland/Commercial/DNA/mcfg_sw.mbn">
+        d411dd819257d03ae7d311e75ed5df6441c39a61a59d9b3288851e5154402043
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Finland/Commercial/Telia/mcfg_sw.mbn">
+        cec50e2eb3a05b7f9dde59dfd45173ebbaf1b68f3ac6b221e41747049d4e9173
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Estonia/Commercial/Telia/mcfg_sw.mbn">
+        05b0f6d4e454e64c72aff986e28dc636360ff9bbbf738c65f4c110e82111034c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Estonia/Commercial/Elisa/mcfg_sw.mbn">
+        ded8c59a438889833527f16fb6ef3a75e36743fa9a02ac62019f9647f5d60917
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Estonia/Commercial/Tele2/mcfg_sw.mbn">
+        69d4af3326110aef93dfaf5fd8259860db6b1f8ea56ace9997b823382a0455ca
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Austria/Commercial/SPUSU/mcfg_sw.mbn">
+        25289cf2c9259669eca72d746976da49d688a6d108dcdcdf2239fb3da36ce2c4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Austria/Commercial/A1/mcfg_sw.mbn">
+        8d9e5442c411daad7fc35844db706699132c2d2aad35d483374b56cf8461e466
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Romania/VoLTE/Telekom/mcfg_sw.mbn">
+        9ad00ccab16d646dc94801ec290d86f57d38620d669473e5a89cda0c15f1d98b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Romania/VoLTE/VDF_RO/mcfg_sw.mbn">
+        2cf1d2ea9283e9143dd96dfc58530ef74f55df50aa1a9f1f62d2701a600d9300
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Romania/VoLTE/Digi/mcfg_sw.mbn">
+        882062f71f857780d05a82b89cb080917d5cbd541493621c5b24cf06ab0eecf6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BY/Commercial/A1/mcfg_sw.mbn">
+        677afd1c834b875b5dfec9e70f13130f34268fdd6c9eb0f0c47ee74dafd7c7ab
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BY/Commercial/MTS/mcfg_sw.mbn">
+        c6e15173fd541f5400d6b3fa1e51b7170dcb74bc79caacfc5ba964b3c04b6358
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/LK/VoLTE/Mobitel/mcfg_sw.mbn">
+        4d4bc14167428531db63bd0c2262b90d739d77777baa163feadc60a3b68aedb8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/LK/VoLTE/Airtel/mcfg_sw.mbn">
+        32240c3dfe64b0ba4f609dd3331b6c307e6f745d16ff2dac4cc33ef869e91fd6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/LK/VoLTE/Hutch/mcfg_sw.mbn">
+        249e1549c275d7b2149997ec0f757a7e29f1f8ab91c7007d8d810b3e38a5345d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/LK/VoLTE/Dialog/mcfg_sw.mbn">
+        2bd544f3401609224b666ae5b648f949b763d504e1d95e5a342934b20255d9fe
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Latvia/Commercial/LMT/mcfg_sw.mbn">
+        e29b61279f9e18f0caf04e73e00b70a772fe9895ea093c2a0aa305428f94af60
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Latvia/Commercial/Bite/mcfg_sw.mbn">
+        1cb910371ecfaf165c9fbf0a4770f4e94e8bd637d946e445eb559420bd3938f1
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Latvia/Commercial/Tele2/mcfg_sw.mbn">
+        b25c20a3e4de4a941ed0740052a819f95d821565a068956b15235c22352855cb
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Norway/Commercial/ICE/mcfg_sw.mbn">
+        286d891f5a6e77f796dd23dda20b873eb6fd44a04273387b5e2a2f5052e6bcb0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Norway/Commercial/Telavox/mcfg_sw.mbn">
+        6bae1c2958f6ce6f5afc80919cd8f31c4c0ed40421d6fee925628179027ff936
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Bulgaria/Commercial/Telenor/mcfg_sw.mbn">
+        c55298fece05ab2a2328fdbc5d7ffd4611d9e5f000c06a5c2e2d9aa5886d6567
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Bulgaria/Commercial/Viva/mcfg_sw.mbn">
+        097895cea1de4ebf692834291fa5f01cf7f9c80e8d0fb08faa328a09ea16a131
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Bulgaria/Commercial/A1/mcfg_sw.mbn">
+        24160b894637b279eee04ed63ed3c33ac4ebd3a15cc4613fb8438101885d2f56
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Cyprus/VoLTE/Primetel/mcfg_sw.mbn">
+        1b770e8b081ae806ff8f5afa8f50733c3ace1a278610f01e62816c36c341f485
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/PU/volte/Entel/mcfg_sw.mbn">
+        5140f813aa14f4a1d74845a387dfb924ff28d02318e027d7e3cc94de3d9ee907
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/PU/volte/Claro/mcfg_sw.mbn">
+        747a8837676b4b9804649116130678b60eefcbbac598a96e9f4860d8b2b31ba3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/PU/volte/Bitel/mcfg_sw.mbn">
+        830b131a46617ef993ad0bbf20aebb814febae2bb4bfc9e9f8ef3fcd3139b066
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/UK/VoLTE/Virgin/mcfg_sw.mbn">
+        ac514453301b9766e48299b2e90d3abb2fea0f0f684ac1886848ede8714041da
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/UK/VoLTE/Tesco/mcfg_sw.mbn">
+        b2a7510e85a25e0412d170a0010709ceafdf836470e2a84f3a716096459b76d0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/UK/VoLTE/Three/mcfg_sw.mbn">
+        e1c10874e4de18f2c3c938f23e553c6dc3f2ddbadaaf81a5866766a03f6f9da7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/UK/VoLTE/Sky/mcfg_sw.mbn">
+        31afc314706692c318c022f094d213bd98d74540b12841242769cb6a16d8e0a0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/UK/Commercial/SPUSU/mcfg_sw.mbn">
+        f28418297c76459622e37938a4279d2f1b1cba327c8637e5cc3a8c73ff440a5d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Iran/Commercial/Irancell/mcfg_sw.mbn">
+        3e5992201a26f7f7644577932dcf6d0c2712bbaf861af08d65b2cb550e4985d2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Iran/Commercial/MCI/mcfg_sw.mbn">
+        072451af51696875632e285ab487354c02e594d6adcf5f842bb20238bbf38e6d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HK/VoLTE/CUHK/mcfg_sw.mbn">
+        fc7dd2e7d0e9bc439b47b3b24d781cb9ade5e7cd9854b8486ae2d5b85e091f90
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HK/VoLTE/CMHK/mcfg_sw.mbn">
+        630d904f7cd20b2d436b4457dbb6e33febbb0e0f35a58cc8e01a22af3ba521a7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HK/VoLTE/CTG/mcfg_sw.mbn">
+        36e315989af4af1992fe6262490c0a411115be70ae143c9ae9ca86ed7103a291
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HK/VoLTE/CMHK_Private/mcfg_sw.mbn">
+        a62f9b83aaae96f233918cc8f83807732eb2b43c53112efc5dd5b4a3177c9c95
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HK/VoLTE/CMHK_Airport/mcfg_sw.mbn">
+        80f04b4d014160136b799e1bf2e5c9d8b906e2123e0afa7b5dc90be451fbc630
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Vietnam/VoLTE/Mobifone/mcfg_sw.mbn">
+        74eb1edd6957dfde9b898340e8810d6c9885073e6f297e82b851a73ff621b917
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Vietnam/VoLTE/Vietnamobile/mcfg_sw.mbn">
+        667943a3e082da72542564ba1b10ae655b79c9b390aece096bc46adcdedac14d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Vietnam/VoLTE/Vinaphone/mcfg_sw.mbn">
+        3fef5788394c457abd79d7dc741f9cfcd23dfadfa24c9445b898c30d197f726f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Algeria/VoLTE/Djezzy/mcfg_sw.mbn">
+        f634bea5ff2cca49addb212799fd64dcac4d4b067ebdf56b6b2fae6287853cae
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Algeria/VoLTE/Ooredoo/mcfg_sw.mbn">
+        c6a5442a5acbb5799a61f622dbd5981367abe7fe2950388814db32bb24ac579a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ghana/Commercial/MTN/mcfg_sw.mbn">
+        ccef86118d14ad5ba688e16d9cc8d510f5444ef9b024d58ce5f2e9dfc5b9c84e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GT/Commercial/Tigo/mcfg_sw.mbn">
+        4c17d94f17f1ac1d8f710ce04f7b8558b7bd553ee0286fce319dab0c9408ee8e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GT/Commercial/Claro/mcfg_sw.mbn">
+        f1c86212c0aff26a060ffd456b56bd913844bb666cb6b9b15dee35f6f8231139
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ukraine/VoLTE/Lifecell/mcfg_sw.mbn">
+        4c40ad340f052af96d3e9f243071c501d787b444cf7006f5496389e16bf2c641
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ukraine/VoLTE/Vodafone/mcfg_sw.mbn">
+        50102a23ee95e04f7bb5daca1ff03e9027b243d207564bccbf1fa784a63896a3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ukraine/VoLTE/Kyivstar/mcfg_sw.mbn">
+        2e755a2bf465c9f5ba91995297b626ff372fb784ef8a535bca1e7b7f5c99fe6f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Argentina/VoLTE/Claro/mcfg_sw.mbn">
+        16ea342d26984b6192321f63451ed5f5f925cad9f9610c81e6f4066d4bf96aa9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Argentina/VoLTE/Personal/mcfg_sw.mbn">
+        5275b11f9672a67bf383d344dbb8b7d5e181d9a986664937347e693e0b0bbc75
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Argentina/VoLTE/Movistar/mcfg_sw.mbn">
+        351b290e3822b6fc163cd49db721883ab52451e90e34fe914e35b8ce012cd3ea
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HN/VoLTE/Tigo/mcfg_sw.mbn">
+        b3eb3f621ae85757381a9c9e02eda5b57fb10133599951b25146f2f45cd45a7b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HN/VoLTE/Claro/mcfg_sw.mbn">
+        4193b43429d83c9965f8c4cbd1bd92b57c1fe1376e653fb547bbeac73eb25995
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HU/Commercial/Telenor/mcfg_sw.mbn">
+        c237a87f4288bc2d00a50020f0ef97e2912badde315dd15708f5b0243c46d41d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/HU/Commercial/Digi/mcfg_sw.mbn">
+        8df839faf711490808e525ea74b12de1f82281f585f0a457e1d2fe36215355ba
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/India/VoLTE/BSNL/mcfg_sw.mbn">
+        3aec78e750856901b21e974c76188e2a02e34221660622f85912cca7b1ba58a3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/India/VoLTE/IDEA/mcfg_sw.mbn">
+        3fd749fe9b38f584056a555fdcd545e272a4ec7b3672d5bb5bf77a79b336f7e4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/India/VoLTE/VDF/mcfg_sw.mbn">
+        3a4f001ff13682f04e61ac8a2556a4ade3a5d0d57b9c4343a83b2d3bedbc0ffb
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/India/VoLTE/Airtel/mcfg_sw.mbn">
+        bcc92233c9dab6ac8627107c3a2750d365440963a6622844b5e7fa4d5000a3e7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Spain/VoLTE/Lowi/mcfg_sw.mbn">
+        d8943ac636564bb8986bb72ba91a8642882264e1f10b4457b7a0f40f658f71b0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Spain/VoLTE/Digi/mcfg_sw.mbn">
+        3ee73950ea898d85ebc4ee0cbd1a1739565f801297f7235b9cda826be202846b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Spain/VoLTE/PTV/mcfg_sw.mbn">
+        56996b3885122fb088a56a117115dff8b19e7e69929eaa52ab05f787a4c09d6c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Spain/VoLTE/Yoigo/mcfg_sw.mbn">
+        761062fd725cfb41359a0ce7b31310d66d3c57fb5f21f4519c362d49e77ac1a8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Cambodia/VoLTE/Smart/mcfg_sw.mbn">
+        cec94f1daa9f8ae3a9150335623de5837fbdc44bb8de0d799820b0271262e34a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Cambodia/VoLTE/Metfone/mcfg_sw.mbn">
+        e80ad26a1ba20905d46b1183c6ce60abec691a150d24ca8c0ca67b6800b99305
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Cambodia/VoLTE/Seatel/mcfg_sw.mbn">
+        2779eda4ec1c2d4c37ead350b9b59d0697b663c2666c2793d687323cbb35e738
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Cambodia/VoLTE/Cellcard/mcfg_sw.mbn">
+        a2040748e23497565db50aa0a5cfdc4ddc64449628750127bb5ff81003110353
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Cote/Commercial/Orange/mcfg_sw.mbn">
+        80a79b6b57de799cf4ee36ff6eb2f6e5cb1ff508f99f6acd99a3513513024b56
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/EG/VoLTE/Etisalat/mcfg_sw.mbn">
+        d6cc20522fe7b99a602701ededf06280505e4cd8b90acd89dc64f78601ac32ab
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/EG/VoLTE/Vodafone/mcfg_sw.mbn">
+        5b1c8a3dc4c1f24d52058d818d3139c3703037f2f5edcf84adfc1b5bf51158a4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/EG/VoLTE/WE/mcfg_sw.mbn">
+        a9806a657c32e06b87979ec9292857282879d83f623ae7ba8d9ffe27105787a7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/EG/VoLTE/Orange/mcfg_sw.mbn">
+        1066593dabed62a91b44bd1e532fb720c28672cbb4d9d48f736a670d9d78cf7f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NL/VoLTE/KPN_Test/mcfg_sw.mbn">
+        0903a1cdf9e6c30938cccdc182a80b81f0ea137fa8afa1cdd52d360e59fa77c5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NL/VoLTE/KPN/mcfg_sw.mbn">
+        ac7d8be3c12dbac9d8359fad3c2ecf7285f2ce1155990b3446c094eb77b50be6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Mongolia/VoLTE/ONDO/mcfg_sw.mbn">
+        97575873e2053e23d8c6db8e364e492dd41cbb7ea24da0cf123ca9e0d63f6c2b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/France/VoLTE/Coriolis/mcfg_sw.mbn">
+        4e24c7de977f1829550b23142af69c4d3ed9bbff086d42bc65aa6007ccd555cf
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/France/VoLTE/Free/mcfg_sw.mbn">
+        8461b1d0b33c57ad86f216943a6ec3c524bcbd7fa912e5a91c47fdad4a70574d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/France/VoLTE/Monaco/mcfg_sw.mbn">
+        7ab23a3387bac0ce42dda884915845bf1c7c713719eb88ca1ee5a28f20ef97d4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/France/VoLTE/VITI/mcfg_sw.mbn">
+        694c3861f7f76a4586cbbd782aa3fbb24723f2aee5090e7dd767ca5124758ac2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/France/VoLTE/Lebara/mcfg_sw.mbn">
+        799724f622e0bf924f1eed0c8dfb49da397a71c47855906adfdd7d3f76f1dbe9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/France/VoLTE/ZEOP/mcfg_sw.mbn">
+        98dee26207865cd90ce781b6d35b6daab6f829ce2318d97659125423a1d311aa
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/France/VoLTE/EI/mcfg_sw.mbn">
+        ca06e1fc01a464e2dd4c2dba812474db1fdbea7a037e7b88ad9e0898ca07da66
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwMobileN/mcfg_sw.mbn">
+        d99c3a910fb7067820ce477f5804571426ae63908d083ee37c1bdb8380786623
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwThumb/mcfg_sw.mbn">
+        460deaa858d74551aa8877e2a718688f5f1297d47b30b35d81469ebd28fc6dc2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwInlandC/mcfg_sw.mbn">
+        5c69c85539b471daafc3ac9e95475717baf96d2f7f237c760ddd4dd2ddab5106
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwBlueW/mcfg_sw.mbn">
+        841ae0aea3341a8fd80dc7aa0134a876d80b6330f7def3f180f063a55bca2ab9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwPintBelt/mcfg_sw.mbn">
+        2e7056a04bd17679ab77207943f93abc9b716312c2d6996b7af89ed3ec04f05e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwCopperV/mcfg_sw.mbn">
+        09932ee5e65388a4f58079e6f254a5d142586399d6b00c11e005e0e86d5d942f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwUnitedW/mcfg_sw.mbn">
+        c90c4afa9c276bfe5032f9da1f854715984752a9b707f196487c1dc451cf370a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwIllinoisV/mcfg_sw.mbn">
+        ffed3d06837bfb002d94eedf99971e74fcc264cf334b58500340691d05868284
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwJamesVallyW/mcfg_sw.mbn">
+        4e81d7c8af56ccc638186280d3d2e4e7c1d6e9563fa318ccdbfaa39c60a2fe66
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwPioneerC/mcfg_sw.mbn">
+        6f46cf4eb39d03166911867af6245a7f4f88be0f1bb6c5471a658ef0529ab00d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Vzwvirtural/Commercial/VzwThumbC/mcfg_sw.mbn">
+        29f4f487894cbb0800ea9a98679f77884cbef50e4ea4794cc75abc2c278716c6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Verizon/Visible/mcfg_sw.mbn">
+        1af3e6a54e0b1d71ab05de58778bca782e96fedc36ec73ef1616bc7b39670efe
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/CSpire/Commercial/mcfg_sw.mbn">
+        75c933bda22936509439f3b50e08f602fb7ffbfdfb4b0273f271972869e7fe2e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/ATT/Cricket/mcfg_sw.mbn">
+        a250692c882ec3ed4dd93acfed7d12ffdca8d282f46ec621d18be3281df3d890
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Commercial/Videotron/mcfg_sw.mbn">
+        34b32025b4df5c4acc4f7d33a9952820b55f8258efea8b92e4371bd9eab48a4a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Commercial/Freedom/mcfg_sw.mbn">
+        ac41f17aaf574382834f324fa20923b4277da1a39af56522df1a16a73e3ea4e3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Commercial/Cellcom/mcfg_sw.mbn">
+        092ce78336008f57db513c4b6c4014c4f6cde4039bc71fd14d923cd01ba229c4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Commercial/GCI/mcfg_sw.mbn">
+        19ef37077d23329155a9b26220a7b6f179f3f8765823126e984cf687fe9fa005
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Viaero/Commercial/mcfg_sw.mbn">
+        9477cec420ee3059017961a5f7ab88aeba5d6946cc6c721301b17b7a10ba0a0c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NA/Altice/Commercial/mcfg_sw.mbn">
+        7fc1cc83769dc69445bf72e3ed3ff0bcff542e7d780920599dd9ab48d50acab9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ireland/VoLTE/Eir/mcfg_sw.mbn">
+        cf4aad5da26c183faac95225daf84f01a7d8844b9f7088469a4b2d7f6be112c1
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ireland/VoLTE/Three/mcfg_sw.mbn">
+        7c50f7a0a86ece106b79944e4902fb7302b874570e7dfca00dbaf76a74a8b527
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BH/VoLTE/Batelco/mcfg_sw.mbn">
+        8e2db5fa20d9010fe20809d0b3ea92737dfa78ad4d7044c134e40bd8d27a9b9c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BH/VoLTE/Zain/mcfg_sw.mbn">
+        0a057019730b9a3148f4f183ede067897a39728ba3ba6d8f9837f47a55f3e98e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BH/VoLTE/Viva/mcfg_sw.mbn">
+        d3377c2b48f43f468656cdde73b89a4d27c91b0beb9650dca065689071915797
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CR/VoLTE/Liberty/mcfg_sw.mbn">
+        bba436bf5b886066fa72e09dbf4fa8df5e3b41e9b11da55dd79f4030feb0334e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CR/VoLTE/Claro/mcfg_sw.mbn">
+        7aa964da9a158e735ba5754c61cd09f2cb92845fff446ba87c313ffdf03a6841
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CR/VoLTE/Ice/mcfg_sw.mbn">
+        dc08c5c98fa84ed49c97af6fd21e3b0a725ded65c63df53e9b253c89f5970219
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Dominican/VoLTE/Claro/mcfg_sw.mbn">
+        daa83b8bf55b6b419880ee211018b7a457d3a1d61ee327dbf062e6ce14b4c548
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Dominican/VoLTE/Altice/mcfg_sw.mbn">
+        9866c86fdb0d8f3d7af6692a5708d7b2a50cb84ca54ae6b294d5844fc81b8d8f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Thailand/VoLTE/NT/mcfg_sw.mbn">
+        bec03cdd3ed47bc9502b6b7fef29ba090d69f95027630e47aa8713c85073b529
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NG/VoLTE/MTN/mcfg_sw.mbn">
+        b30005b1044fe814da7aa786fa852975fb572bbb3a7ed28a255d999724753170
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NG/VoLTE/Spectranet/mcfg_sw.mbn">
+        d19e60560933d5116ef426e15fa8931afedd09ef13d9f88ad2f924686ab7b72b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NG/VoLTE/Airtel/mcfg_sw.mbn">
+        bd280a78213b849e64f204a34d9a338485f01ee5f5381439917bc8543b83bc5f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Pakistan/VoLTE/Telenor/mcfg_sw.mbn">
+        3ae26e9521d9eef86c8c06d6a2a128806e6c90d8b6051f2b0eeb2491dcb854a1
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Pakistan/VoLTE/Ufone/mcfg_sw.mbn">
+        3788c249945fd9a202c6a2d819dd2100cf60e1ee2a6898428865f6b17a2b3e0c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Pakistan/VoLTE/ZONG/mcfg_sw.mbn">
+        ebb42a2f1dda78d9e1a6bd220c24f82413ff6715fa7f474ba1a8692b70dcc3d8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Pakistan/VoLTE/Jazz/mcfg_sw.mbn">
+        9f20d155f4debfdea822ef7f853e28b6bb48ac9ac39bfdcfdfeff2b6bd7553af
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Croatia/Commercial/A1/mcfg_sw.mbn">
+        95fbf7f84fd909aa887038aa9fb9d45d9bb11e9005e8ea5816258e4a3362ca0a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GSMA/VoLTE/Gibtelecom/mcfg_sw.mbn">
+        b7fe46f642f8afd38e755ef75c02a8ca5b2a9b7ba3d6ecb5b74fa0be91a9a248
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GSMA/VoLTE/Truphone/mcfg_sw.mbn">
+        4fb8ba87b0180bc707e8ad5497ba1f471e0930d1a43d5bfa8620059787fe2b21
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GSMA/VoLTE/Profile4/mcfg_sw.mbn">
+        1fa3146a5795d4ce7d1fac7aa72366e67049bf1fa439cb2823293cba6f62b860
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GSMA/VoLTE/Profile6/mcfg_sw.mbn">
+        954607b803f4b264a5b6b1f54c672821895e2e76596c6e41bd4fa94072dc87d6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GSMA/VoLTE/Profile1/mcfg_sw.mbn">
+        f5bb6efb309aaa622943b1b3d5a7234db1840d9454221e5fcbc4d2f5b7955c25
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Iraq/VoLTE/Zain/mcfg_sw.mbn">
+        da8c80e29ca125c8c78f47f34a019c407f614cbf1d0d73d61a6cf98f7cd1633b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Iraq/VoLTE/Asiacell/mcfg_sw.mbn">
+        fe5babf58afd45238a1a19a699c87a93505251b54ddc116952a8827a05b2d42f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/TPG/VoLTE/Tpg/mcfg_sw.mbn">
+        3f47de7dee15a80afd13b294156d1bf39562ad075e8cbfc660325c68f8347fb7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Caribbean/VoLTE/OCA/mcfg_sw.mbn">
+        27c08199d1188e3906932b210a69cb897942c5efbd8cd5358682cc411d9eaa60
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Plintron/mcfg_sw.mbn">
+        8f864397c958c1a33f49ddae92c25fd142209f543c97c859e882fe9c241348ee
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Kena/mcfg_sw.mbn">
+        79773cade93a3071199416d75c4e41b11376d54469680074278c5215801df7f5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Postemobile/mcfg_sw.mbn">
+        6b0bec91dcab23e0575058d87014916660456a7d87e95d01f8c93e9d1070f858
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Vianova/mcfg_sw.mbn">
+        fc4a862eec482fb18545baa293669e2ad7456688b245d768bee478f0df3a26e7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Coopvoce/mcfg_sw.mbn">
+        f28d6a3f8ac3cba7c2093b78c77cb5df2d3a71b12e2600333027ee24e78d5fb2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Iliad/mcfg_sw.mbn">
+        f0cce3f3c4c46ad6c932604dfffd59c40ea8becd08fed8c28af5c51c23c0e5ec
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/WindTre/mcfg_sw.mbn">
+        aaa84f7d31ee301af49a96e6f5944885d423231332d013482f04e0f09f61bc86
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Digi/mcfg_sw.mbn">
+        0292a6d7254234c76364894e877682adc1d6c05ede07a68f8fb7796159fd4a72
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Lycamobile/mcfg_sw.mbn">
+        094c3501bf757c3585625f065f10133fe9274145e18f169f7fd7336a5abb2cd0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/VoLTE/Fastweb/mcfg_sw.mbn">
+        ef7fecce0c064b837e08dfa503f2684958df353482ce897c056bef3422b16fa1
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Italy/Commercial/SPUSU/mcfg_sw.mbn">
+        5c7ce73f87e4b44450ab02115a276fbcfbfb615639e1a42a1fc9532924902364
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Uzbekistan/VoLTE/Beeline/mcfg_sw.mbn">
+        c77968a49dfcc2a0a1317f0a94bfc6f13906aea6bb763c3a261596167f2ba247
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Uzbekistan/VoLTE/Ucell/mcfg_sw.mbn">
+        dae44c8d61ad4239e3c283942ceb30530364cf35ed00e7fd66b0b81596b7e1e5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Nicaragua/VoLTE/Claro/mcfg_sw.mbn">
+        95a3f1c1e014e3b96f7e26f89087df0bb00b74960c7432d6f913a897562c0c12
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Slovakia/Commercial/4ka/mcfg_sw.mbn">
+        0ff8866d7e213ad0821dd4cdbbb1b606e7fb8bf532abf3609d0767787a7f1c1d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Slovakia/Commercial/Telefonica/mcfg_sw.mbn">
+        58c31eee2a9db8d325e22d2c32460eeed9d55ff28f43a8d81ecab694ebfb7933
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Israel/VoLTE/We4G/mcfg_sw.mbn">
+        ec0ae55ef3c0d41bb4cddb302dc5a98f783c13b204a492c1979a1a02958fceeb
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Israel/Commercial/Partner/mcfg_sw.mbn">
+        e45079e81592e1a916f5d76e866f1ed3b5bfc3e542df195fe3d08bb9979ac9bd
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Israel/Commercial/Hotmobile/mcfg_sw.mbn">
+        2a323566fd51512767235bd61a0a7befaf3f25464ebb1cc4a768557e3315a405
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Israel/Commercial/Mobile/mcfg_sw.mbn">
+        493c7328c24d61919f7b4a5b7e81bdd93ef1e3b2c8d8bf605ad184af19888643
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Israel/Commercial/Pelephone/mcfg_sw.mbn">
+        7c4d29f8a241939d1ad893c569b1d5c929d32c49e88ba6f3769dcf99d5c74836
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Israel/Commercial/Cellcom/mcfg_sw.mbn">
+        2074e319d6eb6cef6f175bc867cc5fe0043b0bcf5fd5fd93c7cc9b2c636dce70
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Israel/Commercial/Annatel/mcfg_sw.mbn">
+        e0bb9d52b2a914b8fc1e2c8181e583cc9c2f6c7153d27f8a971b7b53603799dc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/ZA/VoLTE/MTN/mcfg_sw.mbn">
+        0f020949d5e3cffd50e67a886123342de51cb0942d85665f3bac1e3d7504c776
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/ZA/VoLTE/Telkom/mcfg_sw.mbn">
+        221f82aea93f440c862dc1acf21acc3b8d9c319f515e86a227bec44324e55b05
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/ZA/Commercial/Rain/mcfg_sw.mbn">
+        b9b10056f6a82ed897f7deb0c30e4ba68730279b31e68ec8a26b65939a85dfd9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Paraguay/VoLTE/Tigo/mcfg_sw.mbn">
+        780263f3ddbb919cef4d9ff7eefe4f4b94361e8ef28a2bd8602bd1608a5b063f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Paraguay/VoLTE/Claro/mcfg_sw.mbn">
+        a8b8e421bed5185de1e9e309c5e167597e687de63ba581b40f8f76c751c59f19
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Paraguay/VoLTE/Personal/mcfg_sw.mbn">
+        6dcd163e3cb75df80af8be7278635d2bdbcb3fbe72b296b75a7e2a165b2cc8b5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Luxembourg/VoLTE/Post/mcfg_sw.mbn">
+        98ed8d69bc962ee3f6af6ab17222fbcbce3621ffb99c94f961c116d39c07f5af
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Luxembourg/VoLTE/Tango/mcfg_sw.mbn">
+        97d540c228084cea4c573c591f53d62d977091a73baaadef543498ae71422e5b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Brazil/VoLTE/AmericaNet/mcfg_sw.mbn">
+        405ab9e354edfe8d5cdfe3d40a04f3a6f23f84b95a1d2d8be27cbb6cd893739c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Brazil/VoLTE/Unifique/mcfg_sw.mbn">
+        b6cecca7f67994ae8ac2a5b74242d4ace8a3539ccdeb775d764cd82b1a94bca9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Brazil/VoLTE/Brisanet/mcfg_sw.mbn">
+        36a10fc7098398935e6e9bad1e1d77b6d199e606ba1fc23695458493f5bd4dcd
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Portugal/VoLTE/NOSLAB/mcfg_sw.mbn">
+        5a7d62de0dd6ed2818ef82098553125de95544f9971a53b7393fd3c9fc8d1873
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Portugal/VoLTE/MEO/mcfg_sw.mbn">
+        ef2f3da42359511fa2a83155d246c3aa0cc2d0f3e3d6084dd4014b3b5b81048d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Portugal/VoLTE/NOS/mcfg_sw.mbn">
+        cb769d06995e9fc1c3d0156329522a6e5a9f6d0b24240ebb3d996abb4db814dc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Portugal/VoLTE/Digi/mcfg_sw.mbn">
+        aa8ac88d2ba6cde5549769989f562569b6aa615e80b0efdd782f308d03284bb6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/LAOS/VoLTE/Best/mcfg_sw.mbn">
+        ecb69cbfee7433020137d6979a0caa7c9f87668a93af8384ae6d3f38663734b3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/LAOS/VoLTE/LTC/mcfg_sw.mbn">
+        72646bef9a95573288a34f8c0fc967c240c7a3d3878d86d5c06ba03333a8f16c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/LAOS/VoLTE/Unitel/mcfg_sw.mbn">
+        e9671e3250c652052bc7ede4d4ddb85cc8a5ee07d2bd01e2959cc3fbcaf2208b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BA/VoLTE/Mtel/mcfg_sw.mbn">
+        ed6525e0031f638e194c4f72aeb6f7a9553f03a70dff8a98f2b2ea8eb3f4f71e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BA/VoLTE/Telecom/mcfg_sw.mbn">
+        9dd8696e002831401658105d808b8b623d28de754e5d5363c77ef97eddd1d0bf
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Lithuania/Commercial/Bite/mcfg_sw.mbn">
+        a074fc17bfa53efd0abfba8821d1721e62cbb8a5427d660ec9ca706477076678
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Lithuania/Commercial/Telia/mcfg_sw.mbn">
+        06d9f238297fefd6423af8e7cdae0f5de91eb1a0ceeef0030002822293dbae15
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Lithuania/Commercial/Tele2/mcfg_sw.mbn">
+        fbc3ce902e6c5e9dd4651590b1cbf87d15391ade89d91754968d19fa8cfb3ce8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ecuador/VoLTE/Claro/mcfg_sw.mbn">
+        3288221e087d5e5c3e697ab52c3788fc6ee50e5626b020f1dade2bca6ed830af
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Ecuador/VoLTE/Movistar/mcfg_sw.mbn">
+        4e41b52498a100df2a93f587a140a04183151c552c03271770fd6c0757c66b23
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Czech/Commercial/Telefonica/mcfg_sw.mbn">
+        66a990253e328174deee8e8f5d718ce38ea7d9a943c62d7becb6aa8bacf4e2f5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Slovenia/VoLTE/Telemach/mcfg_sw.mbn">
+        7cd80b9cb3865db03889d4934201b3be7515b30b69580471ebaa308a6a5caef9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Slovenia/VoLTE/T2/mcfg_sw.mbn">
+        fc9a31a5978abdc4c2863f43b473e278c4d86d0ce247b15734d75f907784f27e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Slovenia/Commercial/Telekom/mcfg_sw.mbn">
+        44d92afbebb3ad4f578f850b4b55b74bc0383d0960a18709ae9ffc08787209ff
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Slovenia/Commercial/A1/mcfg_sw.mbn">
+        033608665856a1d608d03ebd030962b460a21422cbdb1af5831ce4db5630110e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Philippines/VoLTE/Dito/mcfg_sw.mbn">
+        7a7d5091230602be3344e9185e3a13f506c747b2d65572ec18bad097c759ac02
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Philippines/VoLTE/Smart/mcfg_sw.mbn">
+        b1a3ccd0df756f6064012ecf75981c0908c5eda0e1cf793a12e9aae355ec3fce
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Iceland/VoLTE/Nova/mcfg_sw.mbn">
+        0e1f893dca1054717e598229fadbba7273bc65582723a5c2dd7e9b49ae6ba209
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Iceland/VoLTE/Siminn/mcfg_sw.mbn">
+        afae9e8982b129d2aba6487c6b7b6fcc774cd21290e5b9ca2c4712c8e0480ec4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Iceland/VoLTE/Vodafone/mcfg_sw.mbn">
+        10b74970f04247c930a0f3e75df1832732879bc4f93b74f932e3f9724868470f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Bhutan/VoLTE/Telecom/mcfg_sw.mbn">
+        792f426f1375a36f85aa4b7e34142e3f74131e51fd92402442887549d20d6aa5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Arabia/VoLTE/Salam/mcfg_sw.mbn">
+        931c610784a766567ecad3eba40f2280400940dc88f4d18d7c256d69523679eb
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Arabia/VoLTE/Zain/mcfg_sw.mbn">
+        566796c5dd2565d0b1d47b6c3f6446be501757e56783bac4c6ce49ae27fa5fc2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Arabia/VoLTE/Redbull/mcfg_sw.mbn">
+        b9dff76788458dbd65437b43af2f0fdf97aa69b0a8ba9823f30f1b28fbbd7bf2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Panama/VoLTE/Tigo/mcfg_sw.mbn">
+        a311b9b4f2ca8baed3686ada3ab39e2cb9a719dc745c063ec3dd55b832aee042
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Panama/VoLTE/Claro/mcfg_sw.mbn">
+        81792c35fbc63b3b024649594e1d5c5e31fd096951a1d4562749ced371a2609e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Panama/VoLTE/CableWireless/mcfg_sw.mbn">
+        9f5bbb8d5f8c736ff4bb3b9bf8cf53bfacba4264b53dfd5642e8db70dcc5839d
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Lebanon/Commercial/Touch/mcfg_sw.mbn">
+        041b4c1ec748441332b88efca9988add357fd1f768efd2dc37d131070738a6f3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Lebanon/Commercial/Alfa/mcfg_sw.mbn">
+        622f8d74bb5444830c361d837abada74966d4661308bd3907ccae2c268a70079
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/MA/VoLTE/Inwi/mcfg_sw.mbn">
+        fb060ba6008eb130ec2389063789281fa2d044a2fe9a1187d2559270d56ec851
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/MA/VoLTE/Orange/mcfg_sw.mbn">
+        143447df8f61ae3e7fbb1389ff377b1eaf98d103c1e1db91109c6b44f4bbba15
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/ID/VoLTE/Indosat/mcfg_sw.mbn">
+        aed9e43016471119c3b9884f55731d4300b33d7ea0f9992811965380614af590
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/ID/VoLTE/Telkomsel/mcfg_sw.mbn">
+        1f711e32f3afe1ab03f0d7d4d346d3faa4d103ea853f75bfc85a324c18dc73a2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/ID/VoLTE/XL/mcfg_sw.mbn">
+        37be0da7281c46717a746074aab8afcbcbb248f9912609b1922658e64c6c6d9c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/ID/VoLTE/Three/mcfg_sw.mbn">
+        024a162c98c776cd3d6f39e23382d0e940c62b752b2f045ac1e967648e462fab
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CN/VoLTE/CTM/mcfg_sw.mbn">
+        d1a0f11e6432af498436ba7506e020381776756bd21823835b347fd22aab4e40
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CN/VoLTE/3Macau/mcfg_sw.mbn">
+        d15cf7513f098461f7afda4a69a3d5c863c705bff635e3cb1f96cfa14ca87ca9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CN/VoLTE/CBN/mcfg_sw.mbn">
+        b2d3dbc8db9135ce5830176a99d6585042f22e6a52ef24fb9c3338625faf05b4
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Denmark/Commercial/Telia/mcfg_sw.mbn">
+        3879fdcf539836a287f204cd20ed6f391d1f37e2b48d9e736d24ec6476724c32
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Serbia/Commercial/Telenor/mcfg_sw.mbn">
+        3b575f613317f4c5152df0cf8e12fb290847f2a49fc29db514ef72e503eb3f98
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Serbia/Commercial/A1/mcfg_sw.mbn">
+        e9de7844a0c51a47bcdd7055001abb4551c38ad48f3147ef622207fc3cdf4f01
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Serbia/Commercial/MTS/mcfg_sw.mbn">
+        313ffd32f24e1efd70a3ef3ecfc59698b7b0484f46d2a0cb2a52670ba0ea34f5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Common/Volte_PTCRB/mcfg_sw.mbn">
+        98fccb42a2072108618d6dcdb4d1ad68068b552970b0c16a8ef87bc665e033ad
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Common/Commercial/Testsim/mcfg_sw.mbn">
+        e3a7df40e330c012115bf0bee5192b6b92ccd6d261bfca5002d11e46440524d2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Common/Commercial/mcfg_sw.mbn">
+        a89c7bf818a2efb339e2fdb15d7cfbaa6f51c1c20960aae634d4d800b1ce6d8c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Turkey/VoLTE/Telekom/mcfg_sw.mbn">
+        8eb164f86061fd9627890f57f1bbdaa6b0674287936c342081c994c44fd0c2a2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Turkey/VoLTE/Turkcell/mcfg_sw.mbn">
+        656121c38798a9d0d1053eba0c1748f630aa4484bff7db87742a8dc4d09c213e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/OM/VoLTE/Omantel/mcfg_sw.mbn">
+        69c13eab2f28bc14dbc79b0e59e6ce389237ac2d72741b30968d46974fdfbbd2
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/OM/VoLTE/Ooredoo/mcfg_sw.mbn">
+        17b8bee9067a0d3813eb9ba1c72c135df4a1a254f47d576d7c933c39b6566640
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/OM/Commercial/Vodafone/mcfg_sw.mbn">
+        ac96d821d955a1e2839d409de51050e43673bc1786c0e2e472e05a442caa6d75
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Mexico/VoLTE/ATT/mcfg_sw.mbn">
+        69f860e19d276d26cf5fbf27a7524457fd09f2bf67e894601b75129392e0a813
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Mexico/Movistar/MX/mcfg_sw.mbn">
+        08330d3602a5d13977812b5034533ebacaafe0f4b2159465360396791d570c7f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Malta/VoLTE/GO/mcfg_sw.mbn">
+        12dc5b672a143b9e02c51f47adb939da1a9646cdf87f210d62fef695031874bf
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Nepal/VoLTE/Ncell/mcfg_sw.mbn">
+        2df97682ed671e185400d114534684a668a8ccc4d33511032ee87ad75a02167c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Nepal/VoLTE/Telecom/mcfg_sw.mbn">
+        de41f8e22a7609e03a8efad686544ac25689cf0e7c17c02e8ea4ec7a670cdd63
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/SA/VoLTE/Mobily/mcfg_sw.mbn">
+        356efc2cfe14e3615a5f6050a9221e9b0b0f4658e6610a585e0ce93f65f42777
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Malay/VoLTE/Maxis/mcfg_sw.mbn">
+        66be7eefdcb07dd405cbebf4920d6c28c61a24b46dff4de03d828fc6f2390ed3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Malay/VoLTE/Celcom/mcfg_sw.mbn">
+        779aa1731b47a66aeaeb827f415a8a7ebf9062cb1b91b152a5d0b7db00cad64a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Malay/Commercial/Digi/mcfg_sw.mbn">
+        08acd5fdd47b43a66e2bd4dd76d8be4bd2ec50078758f1d4262c0b5a14567a1e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/EU/VoLTE/ANFR/mcfg_sw.mbn">
+        078556a8f686f82fb5053e0851db1b4fb0f5623dc59bfcba152761712c64e546
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Yemen/Commercial/YemenMobile/mcfg_sw.mbn">
+        d7f97ea0852814c8921f7c72c163036e6471aec7132186d80b15d536795056db
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/PL/VoLTE/Plus/mcfg_sw.mbn">
+        3832dfa3ee2baffa3bdccb2aeb9fb6cc3c27162e5307c33fa093a43ee7cb21f0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/PL/VoLTE/Play/mcfg_sw.mbn">
+        2d57801342bc90a45c90bcc9eb67630367deb421ae782304fc78fd8d06749320
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Kazakhstan/VoLTE/Beeline/mcfg_sw.mbn">
+        c1d68f4a3f6a072d3da57a4f79e8d7876ff488a5f5fd59b798b0b7e9fb8c37b1
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Kazakhstan/VoLTE/Tele2/mcfg_sw.mbn">
+        ef63deb55585eb4ab401cf0a77207bfe3143b82aa0a594de089375732d95da33
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Armenia/VoLTE/MTS/mcfg_sw.mbn">
+        681ffb79f33c818d0cd24dfbf5635aa9d677119a3784fba630dede588bc77390
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Uruguay/VoLTE/Claro/mcfg_sw.mbn">
+        af173155255b01662324fcca270d1d59953612aa08dbe8e42abae5fbca48f91e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Uruguay/VoLTE/Movistar/mcfg_sw.mbn">
+        19939ad45ad5f8e3f81d42b90fdd6c5fde96a0f9bf4d3257006c0f93aca0038f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Uruguay/VoLTE/Antel/mcfg_sw.mbn">
+        3de545346870f1de7e9e40cabe9ca4fc3478a38c55d7b618e5ef7d6682393c66
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/UAE/VoLTE/Du/mcfg_sw.mbn">
+        e43af65e0836364208d6185e57321b36d34da5d3f4deca46b8bc9170b1b8a6c8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/UAE/VoLTE/ETISALAT/mcfg_sw.mbn">
+        142d01e13ea46f2ec3bccd95a8d5554ee4422ff6a960def9752b244af42cd44c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GR/VoLTE/Wind/mcfg_sw.mbn">
+        9a131d267165879a8459b8fa0a57ef3aa8768ff408fb6aa71653a0eab57472f3
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/GR/VoLTE/Vodafone/mcfg_sw.mbn">
+        736e3738a580487e14de280aedf98228074fdf5e962623f1974146962efa2f59
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Belgium/VoLTE/Telenet/mcfg_sw.mbn">
+        7edc153fc3f96ea008e85d17fcdef79e8e3c90eb511500fc00797456c777d709
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Belgium/VoLTE/Base/mcfg_sw.mbn">
+        7f27e5da3940a13ddd11263cef038d3ccf07e49dac974bb7360eaf7adaa9073c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Belgium/VoLTE/Proximus/mcfg_sw.mbn">
+        431773bc4d5fc9202ac5ebd174ce74adb5738c23bd329cb0cf1c236af523fb2e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Belgium/VoLTE/Orange/mcfg_sw.mbn">
+        297643a3fadecca2ed521b4f48da6bd871073db44649ba77f34f950304e7e786
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Belgium/Commercial/Telavox/mcfg_sw.mbn">
+        6a4e1834db2297f34b309defc2ab4fd4e21a0598cef46efc620caf39820a581c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/KW/VoLTE/Ooredoo/mcfg_sw.mbn">
+        1d464519e6935b0f958e44d96a99223262e7a7b11606832ec5698fca0c1ef0c5
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/KW/VoLTE/Zain/mcfg_sw.mbn">
+        73400d747674273f5ae1e7ef22c3b90723bfc1598081465d28c71f2b02eedde7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/KW/VoLTE/Viva/mcfg_sw.mbn">
+        93e82da363a41a3f177acd54c0000f7840bf8a09f7150b5a2800bb578d364397
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/JO/VoLTE/Umniah/mcfg_sw.mbn">
+        3c302d80a9f830f7a886427cfdad670f59fb26b2f5edaf7fac51927ef85f2bd8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/JO/VoLTE/Zain/mcfg_sw.mbn">
+        df0d0246cd28c1cad225cf0252b824cfc017448ea1b77bf07bee38f22b3d298c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/JO/VoLTE/Orange/mcfg_sw.mbn">
+        025f95c8998e2d7388a8a6975bd24d615f0761aeeb3d552df3c1830de0d48c1a
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CL/VoLTE/Entel/mcfg_sw.mbn">
+        4a6d48dfebe99de085f4efd11771c7ad8f7a535db9d990389a76a20a66c29d00
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CL/VoLTE/Claro/mcfg_sw.mbn">
+        ab33ac01f5c71acba8135f698b572cdbaf2138862d3c0019d89271cfdec16473
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CL/VoLTE/WOM/mcfg_sw.mbn">
+        5da037edb1174b9a5b94e98754fb1518df440f9417cf357049a4cc9e193592a7
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/CL/VoLTE/Movistar/mcfg_sw.mbn">
+        aba0f6f75d43bc4635fe94f18f68fb1faab0e4b436e9128dae7fee00b29c4f4c
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Montenegro/Commercial/Mtel/mcfg_sw.mbn">
+        907fd22a0c61dd279822d00df8d5f3016273055feea4781c3af59d3e717966fc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Montenegro/Commercial/Telenor/mcfg_sw.mbn">
+        538dfff7e8fbaadeb1a2da9c32eac82edb31c0895e8b983c84076e10d6a2c897
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Myanmar/VoLTE/Telenor/mcfg_sw.mbn">
+        d0e32df032898104dce228acfa976679527e966b7549349f45b70415619d40e9
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Myanmar/VoLTE/MyTel/mcfg_sw.mbn">
+        78b6e204575582916749841d1c04265af7fda6d3cc8b682c23ed3999c5607310
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Myanmar/VoLTE/Ooredoo/mcfg_sw.mbn">
+        287c6cc5d879c65317ce723ed06fe2b309ef9c7c80a1b2f188207beac4f24a26
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Myanmar/VoLTE/MPT/mcfg_sw.mbn">
+        f716d6d587c9484eed4fa93aa2e7f87ba9636fdebbd0239c2e9b279530c30066
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Maldives/Commercial/Ooredoo/mcfg_sw.mbn">
+        32e7041aab9f498923aac153a721844d4b922b6c3f5c17202016606ebf83d591
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/KE/VoLTE/Safaricom/mcfg_sw.mbn">
+        541cbfde18a0485f65e8733be50aa4bcfaa2e2875b38a4d625d94223a4f2283f
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/KE/VoLTE/Airtel/mcfg_sw.mbn">
+        db7dcb50ed27a7912b34650603b455dc0814aecd872041d46744a34a5286ad2b
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/KE/VoLTE/Faiba/mcfg_sw.mbn">
+        5deead3a8554a31d10f43572968b93b47421e3a6231462897cecb9120806db08
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/KE/VoLTE/Jambotel/mcfg_sw.mbn">
+        798d3159dc4ed8f947ea63d7d3456556983aa5ef0e41b159ddf47483dc1ce369
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BD/VoLTE/Robi/mcfg_sw.mbn">
+        68bccdd9652b1d8990633b02c71bd96bd661c069396c91cad8daa74c03a03366
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BD/VoLTE/Banglalink/mcfg_sw.mbn">
+        8d98f22af8915f871284d3b88a6870449bd9d22efff3861e85f6ac306ef79aec
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/BD/VoLTE/Grameenphone/mcfg_sw.mbn">
+        a8da43fad2c6d32595b811440e80208be30590b1f8ea073424d87cfc74d986d6
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Mauritius/VoLTE/Telecom/mcfg_sw.mbn">
+        8e2d6716893583ffaa3003702bce650fe9f4cc9a8fd15fc6f9e35c7e0a3ba020
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Reunion/Commercial/Orange/mcfg_sw.mbn">
+        2d4e32ba61b661c428e3b0402d59416386483a7fcf5e87872c51f199cc615090
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NZ/VoLTE/2DEGREE/mcfg_sw.mbn">
+        7e1efb221b783b39b7e05ff8c7aaf4c25f810b02f509ec144892685ca1f2ac97
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NZ/VoLTE/VDF/mcfg_sw.mbn">
+        b7bd99596a530c41aba0fb245417b6212d96a5f0e2a959e028342186866de7d8
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/NZ/VoLTE/Spark/mcfg_sw.mbn">
+        5d0619023604a9f94b7caa6fc41df92e9f149addb6621f659ca051899cdcd5fc
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Moldova/VoLTE/Moldcell/mcfg_sw.mbn">
+        2621c0a2cf5860b0abd2f26d1ef59b6e52570802cc996e7b563993d5cebea7c0
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Moldova/VoLTE/IDC/mcfg_sw.mbn">
+        f6e6132c1cd75a63ca5c97c2ed954939dbe8538223bb6ed09ef935b77886f01e
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Moldova/VoLTE/Orange/mcfg_sw.mbn">
+        81c4e6742ed5a5c9efb1794a8b66f6570b59ab0543114fd5b5bb40fb8796fe27
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Sweden/Commercial/Telenor/mcfg_sw.mbn">
+        c2053990559d78c9850e12b43ead667328676d8c4b37ac90406879ed36058270
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Sweden/Commercial/Telavox/mcfg_sw.mbn">
+        7c5c0f1d0dcebfb55bca992486b2c3dd18782b9e5aa72df42ce4e39d23cb7813
+        </path-hash>
+    <path-hash name="mcfg_sw/generic/OPLUS_EXP/Sweden/Commercial/Vimla/mcfg_sw.mbn">
+        ef2c9f8c6a18ef5ff33a01ace1b60fc05d0b09dd1bae945e1904c859b53df4e7
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/WD/SS/mcfg_hw.mbn">
+        df3913bc0d89d7babc6b57222fb4d9bb1f4c8f500e29f7348e9142f55980a914
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/WD/DSSA/mcfg_hw.mbn">
+        8af66252e823bd148208fa12c8a237139171244166f9315d258b5f82f2a570d3
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/LA/DSDS/mcfg_hw.mbn">
+        597fcdf1957e8ceb7d2e50fd81fac9ae233bb537e00d77cf94fb96b97c916c84
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/LA/SS/mcfg_hw.mbn">
+        2e3933687bcc847045838d238192d919912f54196bb29c0fa4de869148769ecf
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/LA/SS_CDMALess/mcfg_hw.mbn">
+        43cc7b3ef23df61aebf914d0f10f21fd91bebcddf5e6a55713901d13c9c7ada6
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/LA/DSDA_Hybrid_CDMALess/mcfg_hw.mbn">
+        1ca5954bcc6bba0431c9c9bb4c54e094c84f915d5ea53b4d8bb696a3164a0e16
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/LA/DSDS_CDMALess/mcfg_hw.mbn">
+        2fb799f34dfeb2a9d7e5e70e99256d14213caf7754f6f0b53685e820c149542d
+        </path-hash>
+    <path-hash name="mcfg_hw/generic/common/Kailua/STANDALONE/LA/DSDA_Hybrid/mcfg_hw.mbn">
+        6b871a3ca0bf5d48842efb1f4b642068053a6f563170ee0fa0639c46180cdbc5
+        </path-hash>
+</contents>
